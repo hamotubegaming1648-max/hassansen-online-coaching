@@ -55,14 +55,14 @@
 
     .hero { padding-top: 24px; }
     .hero-media {
-      position: relative;
-      min-height: 420px;
       overflow: hidden;
       border: 1px solid var(--line);
       border-radius: 14px;
-      background:
-        linear-gradient(145deg, rgba(225, 29, 46, .18), transparent 42%),
-        url("assets/coach-main.jpg") center 22% / cover;
+    }
+    .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
     }
 
     h2 { margin: 0 0 20px; color: var(--red); font-size: 1.7rem; font-weight: 900; }
@@ -93,13 +93,13 @@
       scroll-snap-align: center;
     }
     .strip-item:nth-child(1) {
-      background-image: url("assets/training-1.jpg");
+      background-image: url("assets/coach-main.jpg");
     }
     .strip-item:nth-child(2) {
-      background-image: url("assets/training-2.jpg");
+      background-image: url("assets/training-1.jpg");
     }
     .strip-item:nth-child(3) {
-      background-image: url("assets/coach-flyer.jpg");
+      background-image: url("assets/training-2.jpg");
     }
 
     .note { margin: 0 0 20px; color: var(--mute); }
@@ -168,7 +168,9 @@
     <div class="wrap about">انا كوتش محمد حسنسن و هنا عشان اساعدك توصل لهدفك</div>
 
     <section class="hero wrap" aria-label="كوتش محمد حسنسن">
-      <div class="hero-media" role="img" aria-label="تدريب لياقة أونلاين"></div>
+      <div class="hero-media">
+        <img src="assets/coach-flyer.jpg" alt="تدريب لياقة أونلاين مع محمد حسنسن">
+      </div>
     </section>
 
     <section class="wrap">
@@ -184,9 +186,9 @@
     <section class="wrap">
       <h2>📸 صور من التمرين</h2>
       <div class="strip" aria-label="صور تمارين">
-        <div class="strip-item" role="img" aria-label="تمرين قوة"></div>
-        <div class="strip-item" role="img" aria-label="تمرين كارديو"></div>
-        <div class="strip-item" role="img" aria-label="تمرين لياقة"></div>
+        <div class="strip-item" role="img" aria-label="محمد حسنسن - تمرين لياقة"></div>
+        <div class="strip-item" role="img" aria-label="تمرين ظهر ومعدة"></div>
+        <div class="strip-item" role="img" aria-label="تمرين ظهر"></div>
       </div>
     </section>
 
@@ -215,7 +217,7 @@
 
     <section class="wrap ba">
       <div class="ba-media" role="img" aria-label="نتيجة قبل وبعد التدريب"></div>
-      <p>قبل وبعد</p>
+      <p>تحوّلي الشخصي قبل وبعد</p>
     </section>
 
     <section class="wrap start" id="start">
